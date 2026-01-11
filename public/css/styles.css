@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #fafafa;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =================
+        Header
+====================*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    margin: 0 auto;
+    max-width: 1200px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+/* Right Side */
+.navbar__right h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* Left Side */
+.navbar__left {
+    display: flex;
+    gap: 24px;
+}
+
+.navbar__left a {
+    color: #333;
+    font-weight: 500;
+    padding: 6px 12px;
+    transition: background-color 0.2 ease;
+    border-radius: 20px;
+}
+.navbar__left a:hover {
+    background-color: #ababab;
+}
+
+/* =================
+       Home Page
+====================*/
+.main-content {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.main-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 32px;
+}
+
+.movie-card {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    margin-bottom: 24px;
+}
+
+#movie-form {
+    display: flex;
+    gap: 12px;
+}
+
+#movie-input {
+    flex: 1;
+    padding: 12px 14px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+}
+
+#movie-input:focus {
+    border-color: #999;
+}
+
+#movie-form button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    background-color: #111;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+#movie-form button:hover {
+    background-color: #333;
+}
+
+#message-1 {
+    margin-top: 16px;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+#movie-results {
+    list-style: none;
+    margin-top: 32px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+}
+
+.movie-item {
+    text-align: center;
+}
+
+.movie-item img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.movie-item p {
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+/*------------------------------*/
+@media (max-width: 500px) {
+    #movie-form {
+        flex-direction: column;
+    }
+
+    #movie-form button {
+        width: 100%;
+    }
+}
+
+/* =================
+       Help Page
+====================*/
+
+.help-section {
+    background-color: #fff;
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.help-section h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.help-section p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* =================
+        Footer
+====================*/
+
+footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    color: #666;
+    border-top: 1px solid #e5e5e5;
+    background-color: #fafafa;
+}
